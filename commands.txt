@@ -1,0 +1,7 @@
+cd ~/Documents
+
+cd PSD_App_Audio
+
+gcc SDR_aud.c -o spectrum -lhackrf -lfftw3 -lm -lpthread -lliquid
+
+python3 SDR_aud.py
